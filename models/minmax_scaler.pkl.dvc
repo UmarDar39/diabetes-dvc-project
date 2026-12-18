@@ -1,0 +1,5 @@
+outs:
+- md5: 002b1a6be65e2b5d2d8bc7b939fe4ea5
+  size: 1728
+  hash: md5
+  path: minmax_scaler.pkl

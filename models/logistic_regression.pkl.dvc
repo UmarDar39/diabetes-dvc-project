@@ -1,0 +1,5 @@
+outs:
+- md5: e28f9ac1be7c66c813224a9b49367301
+  size: 1440
+  hash: md5
+  path: logistic_regression.pkl
